@@ -10,7 +10,7 @@ export function Footer() {
           <div className="md:col-span-1">
             <div className="flex items-center gap-3 mb-4">
               <Image
-                src="/logo.jpg"
+                src="/logo.png"
                 alt="SsShrimps Logo"
                 width={40}
                 height={40}
@@ -88,8 +88,8 @@ export function Footer() {
           <p className="text-silver/50 text-xs">
             &copy; {new Date().getFullYear()} SsShrimps. All rights reserved.
           </p>
-          <p className="text-silver/50 text-xs">
-            Premium Freshwater Shrimp
+          <p className="text-silver/50 text-xs tracking-widest uppercase">
+            Established 2026
           </p>
         </div>
       </div>

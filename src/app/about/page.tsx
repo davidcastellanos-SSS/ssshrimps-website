@@ -28,7 +28,7 @@ export default function AboutPage() {
           <div className="flex flex-col md:flex-row gap-12 items-center mb-20">
             <div className="md:w-1/3 flex justify-center">
               <Image
-                src="/logo.jpg"
+                src="/logo.png"
                 alt="SsShrimps Crest"
                 width={220}
                 height={220}

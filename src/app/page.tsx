@@ -90,11 +90,13 @@ export default function HomePage() {
         <div className="relative z-10 max-w-5xl mx-auto px-4 text-center">
           <div className="mb-8">
             <Image
-              src="/logo.jpg"
+              src="/logo.png"
               alt="SsShrimps Crest"
-              width={180}
-              height={180}
-              className="mx-auto drop-shadow-[0_0_30px_rgba(197,164,78,0.3)]"
+              width={340}
+              height={340}
+              quality={100}
+              unoptimized
+              className="mx-auto drop-shadow-[0_0_40px_rgba(197,164,78,0.35)] [filter:contrast(1.15)_saturate(1.1)_brightness(1.05)_drop-shadow(0_0_40px_rgba(197,164,78,0.35))]"
               priority
             />
           </div>
@@ -103,8 +105,12 @@ export default function HomePage() {
             SsShrimps
           </h1>
 
-          <p className="text-xl sm:text-2xl text-silver/80 mb-4 font-light tracking-wide">
+          <p className="text-xl sm:text-2xl text-silver/80 mb-2 font-light tracking-wide">
             Premium Freshwater Shrimp
+          </p>
+
+          <p className="text-sm tracking-[0.3em] text-bronze/80 uppercase mb-6 font-[family-name:var(--font-playfair)]">
+            &mdash; Established 2026 &mdash;
           </p>
 
           <p className="text-silver/60 max-w-2xl mx-auto mb-10 leading-relaxed">

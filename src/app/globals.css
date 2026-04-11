@@ -39,12 +39,34 @@ html {
   scroll-behavior: smooth;
 }
 
-/* Gold gradient text utility */
+/* Metallic gold text — 3D embossed with metallic shine */
 .text-gradient-gold {
-  background: linear-gradient(135deg, var(--gold-light), var(--gold), var(--bronze));
+  background: linear-gradient(
+    180deg,
+    #FBF5B7 0%,
+    #E8D168 15%,
+    #BF953F 30%,
+    #FCF6BA 45%,
+    #D4A940 55%,
+    #AA771C 70%,
+    #FCF6BA 85%,
+    #BF953F 100%
+  );
   -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
   background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  filter:
+    drop-shadow(0 1px 0 #8B6914)
+    drop-shadow(0 2px 0 #7A5C12)
+    drop-shadow(0 3px 0 #694F10)
+    drop-shadow(0 4px 0 #5A4310)
+    drop-shadow(0 5px 0 #4A3810)
+    drop-shadow(0 6px 0 #3D2E0D)
+    drop-shadow(0 7px 12px rgba(0, 0, 0, 0.7))
+    drop-shadow(0 0 25px rgba(197, 164, 78, 0.4))
+    brightness(1.15) contrast(1.2);
 }
 
 /* Subtle gold border glow */
