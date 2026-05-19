@@ -59,51 +59,75 @@ const caridina = [
 
 const neocaridina = [
   {
-    name: "Cherry Shrimp",
-    grade: "Sakura - Painted Fire Red",
-    params: "pH 6.5-8.0 | TDS 150-250 | Temp 65-80°F",
-    description:
-      "The classic beginner shrimp. Brilliant red coloration that intensifies with selective breeding. Hardy, prolific, and endlessly rewarding.",
-    difficulty: "Beginner",
-  },
-  {
-    name: "Blue Dream",
-    grade: "High Grade",
-    params: "pH 6.5-8.0 | TDS 150-250 | Temp 65-80°F",
-    description:
-      "Deep, uniform blue coloration across the entire body. A stunning contrast against green plants and light substrates. Easy to keep and breed.",
-    difficulty: "Beginner",
-  },
-  {
-    name: "Orange Sakura",
-    grade: "High Grade",
-    params: "pH 6.5-8.0 | TDS 150-250 | Temp 65-80°F",
-    description:
-      "Vivid tangerine orange that practically glows under aquarium lighting. One of the most eye-catching Neocaridina varieties available.",
-    difficulty: "Beginner",
-  },
-  {
-    name: "Green Jade",
-    grade: "High Grade",
-    params: "pH 6.5-8.0 | TDS 150-250 | Temp 65-80°F",
-    description:
-      "Rich dark green coloration that's unique in the hobby. Looks exceptional in heavily planted tanks. A conversation starter for any aquarium.",
-    difficulty: "Beginner",
-  },
-  {
-    name: "Yellow Golden Back",
-    grade: "High Grade",
-    params: "pH 6.5-8.0 | TDS 150-250 | Temp 65-80°F",
-    description:
-      "Bright yellow with a distinctive golden racing stripe along the back. Cheerful and active, they bring warmth to any aquascape.",
-    difficulty: "Beginner",
-  },
-  {
-    name: "Bloody Mary",
+    name: "Orange Eyed Red Demon",
     grade: "Premium",
     params: "pH 6.5-8.0 | TDS 150-250 | Temp 65-80°F",
     description:
-      "Translucent red with color that appears to come from within. Unlike Cherry Shrimp, the red is in the tissue, not the shell. Truly unique.",
+      "Deep blood-red body accented by striking orange eyes that glow under aquarium lighting. A standout variety prized for the dramatic contrast between body and eye color.",
+    difficulty: "Intermediate",
+  },
+  {
+    name: "Fire Red",
+    grade: "High Grade",
+    params: "pH 6.5-8.0 | TDS 150-250 | Temp 65-80°F",
+    description:
+      "The gold standard of red Neocaridina. Intense, uniform red coverage from head to tail. Hardy, prolific, and endlessly rewarding for beginner and expert alike.",
+    difficulty: "Beginner",
+  },
+  {
+    name: "Red Rili",
+    grade: "High Grade",
+    params: "pH 6.5-8.0 | TDS 150-250 | Temp 65-80°F",
+    description:
+      "Distinctive red-and-clear banded pattern with a translucent midsection. Each shrimp displays a unique pattern, making them a favorite of pattern collectors.",
+    difficulty: "Beginner",
+  },
+  {
+    name: "Ultra Ocean Blue",
+    grade: "Premium",
+    params: "pH 6.5-8.0 | TDS 150-250 | Temp 65-80°F",
+    description:
+      "Deep, saturated ocean-blue coloration that borders on royal. Among the most vivid blue Neocaridina available. A showpiece for any planted aquarium.",
+    difficulty: "Beginner",
+  },
+  {
+    name: "Orange Eyed Blue Demon",
+    grade: "Premium",
+    params: "pH 6.5-8.0 | TDS 150-250 | Temp 65-80°F",
+    description:
+      "Deep blue body with captivating orange eyes. The contrast creates an almost otherworldly appearance. A rare and highly sought-after designer variety.",
+    difficulty: "Intermediate",
+  },
+  {
+    name: "Gold Dust",
+    grade: "High Grade",
+    params: "pH 6.5-8.0 | TDS 150-250 | Temp 65-80°F",
+    description:
+      "Shimmering pale gold body with a sparkling dusted appearance. Soft, elegant coloration that pairs beautifully with dark substrates and lush greenery.",
+    difficulty: "Beginner",
+  },
+  {
+    name: "Orange Hulk",
+    grade: "Premium",
+    params: "pH 6.5-8.0 | TDS 150-250 | Temp 65-80°F",
+    description:
+      "Vivid, fluorescent orange that truly glows under lighting. Larger-bodied than standard Neocaridina, hence the name. A true aquarium showstopper.",
+    difficulty: "Beginner",
+  },
+  {
+    name: "Orange Eyed Green Demon",
+    grade: "Collector",
+    params: "pH 6.5-8.0 | TDS 150-250 | Temp 65-80°F",
+    description:
+      "Rare dark green body with signature bright orange eyes. One of the most unique color combinations in the hobby. A prized centerpiece for serious collectors.",
+    difficulty: "Intermediate",
+  },
+  {
+    name: "Ultra Yellowback",
+    grade: "High Grade",
+    params: "pH 6.5-8.0 | TDS 150-250 | Temp 65-80°F",
+    description:
+      "Bright canary yellow with a bold golden stripe running down the back. Cheerful and energetic, they bring warmth and movement to any aquascape.",
     difficulty: "Beginner",
   },
 ];
